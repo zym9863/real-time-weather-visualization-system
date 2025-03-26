@@ -1,0 +1,29 @@
+{
+  "name": "weather-visualization",
+  "version": "1.0.0",
+  "description": "实时天气可视化系统，使用Three.js渲染雨、雪、云层效果",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "three.js",
+    "weather",
+    "visualization",
+    "3D"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@fontsource/orbitron": "^5.2.5",
+    "@fontsource/rajdhani": "^5.2.5",
+    "axios": "^1.6.2",
+    "gsap": "^3.12.7",
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.8"
+  }
+}

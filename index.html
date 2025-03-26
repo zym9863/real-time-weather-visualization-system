@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>实时天气可视化</title>
+  <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+  <div id="scene-container"></div>
+  
+  <div id="weather-info">
+    <h2>天气信息</h2>
+    <p id="location">位置: 加载中...</p>
+    <p id="temperature">温度: <span id="temperature-value">--</span></p>
+    <p id="weather-condition">天气状况: <span id="condition-value">--</span></p>
+    
+    <!-- 数据可视化组件 -->
+    <div class="data-viz">
+      <div class="data-circle">
+        <div class="data-circle-value" id="humidity-value">--</div>
+        <div class="data-circle-label">湿度</div>
+      </div>
+      
+      <div class="data-circle">
+        <div class="data-circle-value" id="wind-value">--</div>
+        <div class="data-circle-label">风速</div>
+      </div>
+      
+      <div class="data-circle">
+        <div class="data-circle-value" id="pressure-value">--</div>
+        <div class="data-circle-label">气压</div>
+      </div>
+    </div>
+  </div>
+  
+  <div id="location-input">
+    <input type="text" id="city-input" placeholder="输入城市名称">
+    <button id="search-btn">搜索</button>
+  </div>
+  
+  <div id="api-key-input">
+    <input type="text" id="api-key" placeholder="输入OpenWeatherMap API密钥">
+    <button id="save-api-key-btn">保存</button>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
