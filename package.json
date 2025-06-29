@@ -14,7 +14,7 @@
     "visualization",
     "3D"
   ],
-  "author": "",
+  "author": "zym",
   "license": "MIT",
   "dependencies": {
     "@fontsource/orbitron": "^5.2.5",
