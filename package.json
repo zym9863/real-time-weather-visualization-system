@@ -19,11 +19,11 @@
   "dependencies": {
     "@fontsource/orbitron": "^5.2.5",
     "@fontsource/rajdhani": "^5.2.5",
-    "axios": "^1.6.2",
+    "axios": "^1.13.5",
     "gsap": "^3.12.7",
     "three": "^0.160.0"
   },
   "devDependencies": {
-    "vite": "^5.0.8"
+    "vite": "^6.4.2"
   }
 }
